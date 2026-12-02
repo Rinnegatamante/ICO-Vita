@@ -21,6 +21,7 @@ Port of ICO for PSVita based off the [decompilation](https://github.com/nathania
 - Install [CapUnlocker](https://github.com/GrapheneCt/CapUnlocker/tree/master).
 - Install the vpk from the Release tab.
 - Download `setup.zip` from the Release tab and extract it somewhere in your PC.
+- If you don't have it already, install [Python 3.10 or higher](https://www.python.org/downloads/windows/).
 - Drag your `ICO Europe (PAL), SCES-50760` iso file onto `setup.cmd`.
 - Copy the content of `ico-data/contents` in `ux0:data/ico/` so that you have:
 ```text
