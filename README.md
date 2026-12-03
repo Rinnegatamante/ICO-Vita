@@ -34,6 +34,11 @@ ux0:data/ico/setup-manifest.json
 
 ## Changelog
 
+### v.1.0.1
+
+- Made left analog mapping more lenient, now running in diagonal movements should be easier.
+- Fixed a bug causing a crash when accessing the Config buttons options.
+
 ### v.1.0
 
 - Initial release.
