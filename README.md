@@ -34,6 +34,13 @@ ux0:data/ico/setup-manifest.json
 
 ## Changelog
 
+### v.1.1
+
+- Further optimized resources loading: this should reduce the micro framedrops that happened when new resources were getting loaded.
+- Fixed a memleak causing potential crashes for very long game sessions.
+- Added support for languages different than English. System language is used by default and can be forced to a specific language in the Options (touchscreen) menu.
+- Added proper Dualshock support for PSTV users.
+
 ### v.1.0.1
 
 - Made left analog mapping more lenient, now running in diagonal movements should be easier.
